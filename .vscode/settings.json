@@ -2,5 +2,6 @@
     "discord.enabled": false,
     "discord.removeDetails": true,
     "discord.removeRemoteRepository": true,
-    "discord.removeLowerDetails": true
+    "discord.removeLowerDetails": true,
+    "liveServer.settings.port": 5501
 }
